@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from argparse import ArgumentParser, Namespace
 
-from plmeval import __version__
+from esmsolubility import __version__
 
 
 def parse_args() -> Namespace:

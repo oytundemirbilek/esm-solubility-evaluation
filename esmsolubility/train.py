@@ -16,8 +16,8 @@ from torch.utils.data import DataLoader
 from tqdm import tqdm
 from transformers import EsmForSequenceClassification, EsmTokenizer
 
-from plmeval.dataset import DeepLocDataset, batch_collate_tokenize
-from plmeval.utils import EarlyStopping
+from esmsolubility.dataset import DeepLocDataset, batch_collate_tokenize
+from esmsolubility.utils import EarlyStopping
 
 # We used 35813 (part of the Fibonacci Sequence) as the seed when we conducted experiments
 np.random.seed(35813)

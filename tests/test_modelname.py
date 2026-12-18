@@ -5,9 +5,9 @@ from __future__ import annotations
 import os
 from typing import Any
 
-from plmeval.dataset import DeepLocDataset
-from plmeval.inference import BaseInferer
-from plmeval.train import BaseTrainer
+from esmsolubility.dataset import DeepLocDataset
+from esmsolubility.inference import BaseInferer
+from esmsolubility.train import BaseTrainer
 
 DATA_PATH = os.path.join(os.path.dirname(__file__), "datasets")
 GOLD_STANDARD_PATH = os.path.join(os.path.dirname(__file__), "expected")

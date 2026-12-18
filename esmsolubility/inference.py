@@ -16,7 +16,7 @@ from torch.utils.data import DataLoader
 from tqdm import tqdm
 from transformers import EsmForSequenceClassification, EsmTokenizer
 
-from plmeval.dataset import DeepLocDataset, batch_collate_tokenize
+from esmsolubility.dataset import DeepLocDataset, batch_collate_tokenize
 
 DATASETS = {"deeploc": DeepLocDataset}
 
