@@ -117,7 +117,7 @@ def calculate_metrics_per_go_term(
 
 
 solubility_pred_df = pd.read_csv("results/deeploc_predictions.csv")
-go_category_df = pd.read_csv("datasets/deeploc_goterms_molecular_function.csv")
+go_category_df = pd.read_csv("datasets/deeploc_goterms_goslim_agr.csv")
 uniref_checks_df = pd.read_csv("datasets/deeploc_dataset_uniref50_check.csv")
 calculate_metrics_per_go_term(solubility_pred_df, go_category_df)
 
